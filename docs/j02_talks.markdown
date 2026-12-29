@@ -5,7 +5,11 @@ permalink: /talks/
 ---
 
 Here is a list of conferences, workshops and seminars where I have been invited to give talks.
-- **2026 INFORMS Annual Meeting**, San Francisco CA, Nov 2026
+- **65th IEEE Conference on Decision and Control**, Honolulu Hawaii, Dec 2026 (Canceled due to health issue)
+
+- **20th International Joint Conference CFE-CMStatistics 2026**, virtual, Dec 2026
+
+- **2026 INFORMS Annual Meeting**, San Francisco CA, Nov 2026 (Canceled due to health issue)
 
 - **2026 SIAM Annual Meeting**, Cleveland OH, Jul 2026
 
